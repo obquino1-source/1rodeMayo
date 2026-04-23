@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Galeria - Trabajo Bolivia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html text-danger">BOLIVIA LABORAL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="derechos.html">Derechos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="galeria.html">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="personajes.html">Personajes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feriado.html">Feriado</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container my-5">
+        <div class="d-flex flex-wrap gap-2 mb-5">
+            <button class="btn btn-primary filter-btn">Todos</button>
+            <button class="btn btn-outline-secondary filter-btn">Minería</button>
+            <button class="btn btn-outline-secondary filter-btn">Agricultura</button>
+            <button class="btn btn-outline-secondary filter-btn">Construcción</button>
+            <button class="btn btn-outline-secondary filter-btn">Transporte</button>
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="galeria-pinterest">
+
+            <img src="../img/1.png" class="shadow-sm" alt="Trabajo 1">
+
+            <img src="../img/6.jpg" class="shadow-sm" alt="Trabajo 2">
+
+            <img src="../img/5.jpg" class="shadow-sm" alt="Trabajo 3">
+
+            <img src="../img/4.jpg" class="shadow-sm" alt="Trabajo 4">
+
+            <img src="../img/2.jpg" class="shadow-sm" alt="Trabajo 5">
+
+            <img src="../img/3.jpg" class="shadow-sm" alt="Trabajo 6">
+
+        </div>
+    </div>
+
+    <div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        
+        <div class="dropdown">
+            <button class="btn btn-warning dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                Filtrar Galería
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Minería</a></li>
+                <li><a class="dropdown-item" href="#">Agricultura</a></li>
+                <li><a class="dropdown-item" href="#">Industria</a></li>
+            </ul>
+        </div>
+
+        <nav aria-label="Page navigation example">
+            <ul class="pagination mb-0"> <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">Next</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</div>
+
+    <footer class="bg-dark text-white py-4 mt-5 text-center">
+        <p>© 2026 1ro de Mayo en Bolivia - Desarrollado por Obed Quino Teran</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/galeria.js"></script>
+    <script>const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]'); const tooltipList = [...tooltipTriggerList].map(tEl => new bootstrap.Tooltip(tEl));</script>
+
+</body>
+
+</html>

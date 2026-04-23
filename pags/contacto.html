@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contactos - Trabajo Bolivia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="../index.html text-danger">BOLIVIA LABORAL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="historia.html">Historia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="derechos.html">Derechos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="personajes.html">Personajes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feriado.html">Feriado</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="contacto" class="bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-5">Contacto</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" placeholder="Escribe tu nombre">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" placeholder="nombre@ejemplo.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensaje</label>
+                            <textarea class="form-control" rows="3"></textarea>
+                        </div>
+                        <button type="button" class="btn btn-primary w-100">Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container my-5 shadow p-5 bg-white rounded">
+        <h2 class="mb-4">Consultas Laborales</h2>
+        <form class="row g-3 needs-validation">
+            <div class="col-md-6">
+                <label class="form-label">Usuario</label>
+                <div class="input-group">
+                    <span class="input-group-text">@</span>
+                    <input type="text" class="form-control" required>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">Urgencia del trámite</label>
+                <input type="range" class="form-range" min="0" max="5">
+            </div>
+            <div class="col-12">
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="sw1">
+                    <label class="form-check-label" for="sw1">Deseo recibir notificaciones legales por correo</label>
+                </div>
+            </div>
+            <div class="col-12">
+                <button class="btn btn-success" type="submit">Enviar Solicitud</button>
+            </div>
+        </form>
+    </div>
+ 
+    <div class="container-fluid bg-dark text-white p-4 mt-5">
+        <div class="row">
+            <div class="col-md-4"><h5>Oficinas</h5><p>Av. Mariscal Santa Cruz, La Paz</p></div>
+            <div class="col-md-4"><h5>Enlaces</h5><ul class="list-unstyled"><li>Ministerio</li><li>COB</li></ul></div>
+            <div class="col-md-4"><h5>Redes</h5><button class="btn btn-sm btn-outline-light">Facebook</button></div>
+        </div>
+    </div>
+    <footer  class="bg-dark text-white py-4 text-center">
+            <p>© 2026 1ro de Mayo en Bolivia - Desarrollado por Obed Quino Teran</p>
+    </footer>
+    
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
